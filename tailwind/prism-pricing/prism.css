@@ -1,0 +1,19 @@
+/*! Prism · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./prism.css";
+ * The pack colours become Tailwind colours (bg-prism-accent, text-prism-ink, border-prism-accent/40 ...),
+ * and changing them here recolours every Prism component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'prism-accent': 'var(--prism-accent)', 'prism-ink': 'var(--prism-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-prism-accent: #b9a6ff;
+  --color-prism-ink: #120a2a;
+}
+
+@layer base {
+  :root {
+    --prism-accent: var(--color-prism-accent);
+    --prism-ink: var(--color-prism-ink);
+  }
+}
